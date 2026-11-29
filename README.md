@@ -37,14 +37,14 @@ The rule of the site is **honesty over hype**: every card says which network the
 
 | Category | Projects | | Status | Projects |
 |:--|:--:|:--|:--|:--:|
-| Infra | 12 | | Live | 11 |
-| Web2 (fictional-business demos) | 12 | | Demo | 24 |
-| AI | 5 | | Offline | 3 |
+| Infra | 12 | | Live | 13 |
+| Web2 (fictional-business demos) | 12 | | Demo | 26 |
+| AI | 9 | | Offline | 3 |
 | Security | 4 | | | |
 | Gaming · Other | 2 · 2 | | | |
-| Freelance | 1 | | **Total** | **38** |
+| Freelance | 1 | | **Total** | **42** |
 
-<sub>Counted from <code>src/projectsData.js</code>. Last link check recorded there: 38/38 responding on 2026-11-07.</sub>
+<sub>Counted from <code>src/projectsData.js</code>. Last link check recorded there: 42/42 responding on 2026-11-28.</sub>
 
 <div align="center">
 <img src="docs/img/registry.jpg" alt="Project registry with category filters and the first three project cards" width="100%" />

@@ -1,3 +1,7 @@
+import previewImg_pepe from './assets/previews/pepe.webp';
+import previewImg_koalak_care from './assets/previews/koalak-care.webp';
+import previewImg_kiopay from './assets/previews/kiopay.webp';
+import previewImg_alfa_skills from './assets/previews/alfa-skills.webp';
 import previewImg_kipu_anon from './assets/previews/kipu-anon.webp';
 import previewImg_mad from './assets/previews/mad.webp';
 import previewImg_avs from './assets/previews/avs.webp';
@@ -40,6 +44,60 @@ import previewImg_dental_estetica from './assets/previews/dental-estetica.webp';
 
 // Orden: lo mas reciente primero.
 export const projects = [
+  {
+    name: 'Pepe',
+    alias: { en: 'The classmate who gets it wrong', es: 'El compañero que se equivoca' },
+    url: 'https://pepe-companero.vercel.app/',
+    status: 'live',
+    env: { en: 'Web + WhatsApp (sandbox)', es: 'Web + WhatsApp (sandbox)' },
+    preview: previewImg_pepe,
+    bucket: 'IA',
+    tag: { en: 'AI · Education', es: 'IA · Educación' },
+    description: {
+      en: 'An axolotl classmate who does his homework wrong on purpose: middle-school students correct him on WhatsApp or the web, and he never gives the answer because he doesn\'t know it. If a student gets stuck, Pepe goes down a ladder of hints (0 to 4), and the step where they solved it is their real level, which the teacher sees in a panel with the group\'s gaps and who needs attention today. The AI only classifies and writes; a state machine with 395 tests decides the level. You can try it without a code. Built by a team of three for the UniconHub Hack 2026.',
+      es: 'Un ajolote de secundaria que hace su tarea mal a propósito: el alumno lo corrige por WhatsApp o en la web, y Pepe nunca da la respuesta porque no la conoce. Si el alumno se atora, Pepe baja por una escalera de pistas (0 a 4) y el escalón donde lo resolvió es su nivel real, que el maestro ve en un panel con las brechas del grupo y quién necesita atención hoy. La IA solo clasifica y redacta; una máquina de estados con 395 pruebas decide el nivel. Se puede probar sin código. Hecho en equipo de tres para el UniconHub Hack 2026.',
+    },
+  },
+  {
+    name: 'Koalak Care',
+    alias: { en: 'Self-improving care agents', es: 'Agentes de cuidado que se mejoran' },
+    url: 'https://koalak-care.vercel.app/',
+    status: 'demo',
+    env: { en: 'Live landing · local agents · synthetic data', es: 'Landing en vivo · agentes locales · datos sintéticos' },
+    preview: previewImg_koalak_care,
+    bucket: 'IA',
+    tag: { en: 'AI · Health · Agents', es: 'IA · Salud · Agentes' },
+    description: {
+      en: 'Local agents for nursing homes: the nurse logs the shift, the agents sort and prioritize it, and they tell the doctor whom to check first. Every mistake the doctor corrects becomes a lesson, and the lessons build the next version of the agent. It runs on the home\'s own computer (local model and voice), is not a diagnostic system and uses only synthetic data; the landing is live and the agents run locally. Built for the RSI Hackathon (Kavak × OpenAI × Primero AI).',
+      es: 'Agentes locales para residencias de adultos mayores: el enfermero registra el turno, los agentes lo ordenan y priorizan, y le avisan al médico a quién revisar primero. Cada falla que el médico corrige se vuelve una lección, y las lecciones construyen la siguiente versión del agente. Corre en la computadora de la residencia (modelo y voz locales), no es un sistema de diagnóstico y usa solo datos sintéticos; la landing está en vivo y los agentes corren en local. Construido para el RSI Hackathon (Kavak × OpenAI × Primero AI).',
+    },
+  },
+  {
+    name: 'KioPay',
+    url: 'https://kiopay.vercel.app/',
+    status: 'demo',
+    env: { en: 'Demo · sample data · simulated CoDi', es: 'Demo · datos de ejemplo · CoDi simulado' },
+    preview: previewImg_kiopay,
+    bucket: 'IA',
+    tag: { en: 'Fintech · AI · CoDi', es: 'Fintech · IA · CoDi' },
+    description: {
+      en: 'Financial inclusion for market stalls and micro-businesses in Mexico, in one PWA: CoDi QR payments (Banxico, through the Pey API), tickets read with AI, payroll for helpers, debts between neighbors and a credit line paid back from sales, so the owner knows the day\'s real profit. The "Try the demo" button uses sample data and a simulated CoDi; with Pey keys it can generate real CoDi charges.',
+      es: 'Inclusión financiera para puestos de mercado y micro-negocios en México, en una PWA: cobros con QR CoDi (Banxico, vía la API de Pey), tickets leídos con IA, nómina del chalán, deudas entre vecinos y un crédito que se paga solo con las ventas, para que el dueño sepa su ganancia real del día. El botón «Probar la demo» usa datos de ejemplo y un CoDi simulado; con llaves de Pey puede generar cobros CoDi reales.',
+    },
+  },
+  {
+    name: 'alfa-skills',
+    url: 'https://github.com/ALFA117/alfa-skills',
+    status: 'live',
+    env: { en: 'Open source · MIT', es: 'Open source · MIT' },
+    preview: previewImg_alfa_skills,
+    bucket: 'IA',
+    tag: { en: 'AI · Claude Code', es: 'IA · Claude Code' },
+    description: {
+      en: 'The 20 Claude Code skills I use every day, in Spanish and installed with one command: web design, animation with Motion, videos with HyperFrames, HeyGen avatars and an idea council. The installer backs up any skill you already had and checks Node.js, Python and ffmpeg.',
+      es: 'Las 20 skills de Claude Code que uso todos los días, en español y instaladas con un solo comando: diseño web, animación con Motion, videos con HyperFrames, avatares de HeyGen y un consejo de ideas. El instalador respalda las skills que ya tenías y revisa Node.js, Python y ffmpeg.',
+    },
+  },
   {
     name: 'kipu-anon',
     alias: 'Frontier CDMX/26 · Reto 1',
@@ -609,4 +667,4 @@ export const socials = [
 // Última revisión manual de que cada link del registro responde (HTTP 200).
 // Se muestra tal cual en el hero junto con su fecha; actualízala al volver
 // a revisar, no la cambies sin revisar.
-export const linkCheck = { date: '2026-11-07', ok: 38, total: 38 };
+export const linkCheck = { date: '2026-11-28', ok: 42, total: 42 };
