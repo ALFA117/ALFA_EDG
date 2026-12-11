@@ -5,15 +5,17 @@ import { socialIcons } from './Icons';
 const spring = { type: 'spring', stiffness: 400, damping: 22 };
 
 /** Tiles de contacto: ícono en su caja, red y el handle real en mono. */
-function SocialBar({ items }) {
+function SocialBar({ items, badge }) {
   const reduce = useReducedMotion();
   return (
     <ul className="social-bar">
       {items.map((item) => {
         const Icon = socialIcons[item.icon];
-        const primary = item.icon === 'mail';
+        const primary = item.icon === 'whatsapp';
+        const wide = item.icon === 'mail';
+        const liClass = primary ? 'social-bar__item--primary' : wide ? 'social-bar__item--wide' : undefined;
         return (
-          <li key={item.name} className={primary ? 'social-bar__item--primary' : undefined}>
+          <li key={item.name} className={liClass}>
             <motion.a
               className={'social-bar__link' + (primary ? ' social-bar__link--primary' : '')}
               href={item.url}
@@ -31,6 +33,7 @@ function SocialBar({ items }) {
                 <span className="social-bar__name">{item.name}</span>
                 {item.handle && <span className="social-bar__handle">{item.handle}</span>}
               </span>
+              {primary && <span className="social-bar__badge">{badge}</span>}
             </motion.a>
           </li>
         );

@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import './App.css';
-import { projects, socials, linkCheck } from './projectsData';
+import { projects, socials, whatsapp, linkCheck } from './projectsData';
 import { photos } from './photosData';
 import heroPhoto1 from './assets/photos/edg-10.jpg';
 import heroPhoto2 from './assets/photos/edg-09.jpg';
@@ -33,6 +33,7 @@ import {
   MessageIcon,
   CameraIcon,
   GitHubIcon,
+  WhatsAppIcon,
 } from './components/Icons';
 import { useScrollSpy } from './hooks/useScrollSpy';
 import { useLanguage } from './i18n/LanguageContext';
@@ -294,7 +295,15 @@ function App() {
               </ul>
               <p className="hero__closing">{t.hero.closing}</p>
               <div className="hero__actions">
-                <Button href="#proyectos" iconEnd={<ArrowRightIcon />}>
+                <Button
+                  href={whatsapp.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  icon={<WhatsAppIcon />}
+                >
+                  {t.hero.whatsapp}
+                </Button>
+                <Button variant="secondary" href="#proyectos" iconEnd={<ArrowRightIcon />}>
                   {t.hero.cta}
                 </Button>
                 <Button
@@ -372,7 +381,7 @@ function App() {
         <section id="contacto" className="contact" aria-labelledby="contacto-title">
           <h2 id="contacto-title" className="t-title">{t.contact.heading}</h2>
           <p>{t.contact.body}</p>
-          <SocialBar items={socials} />
+          <SocialBar items={socials} badge={t.contact.badge} />
         </section>
 
         <section id="proyectos" className="registry" aria-labelledby="proyectos-title">

@@ -50,6 +50,7 @@ class ErrorBoundary extends React.Component {
           fix={
             <>
               {c.fix}{' '}
+              <a href="https://wa.me/525655102956">WhatsApp +52 56 5510 2956</a> ·{' '}
               <a href="mailto:edgarlopezbaeza.ing@gmail.com">edgarlopezbaeza.ing@gmail.com</a>
             </>
           }

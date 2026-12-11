@@ -1418,11 +1418,62 @@ section {
   color: var(--color-signal);
 }
 
-/* El correo es la acción principal del sitio: se distingue del resto y
-   ocupa dos columnas, así 7 tarjetas quedan parejas (2 por fila en celular,
-   4 por fila en escritorio). */
+/* WhatsApp es el contacto prioritario: ocupa toda la fila, más alto, con el
+   número grande y una etiqueta. El correo ocupa dos columnas para que las
+   otras 7 tarjetas queden parejas (2 por fila en celular, 4 en escritorio). */
 .social-bar__item--primary {
+  grid-column: 1 / -1;
+}
+
+.social-bar__item--wide {
   grid-column: span 2;
+}
+
+.social-bar__item--primary .social-bar__link {
+  position: relative;
+  min-height: 84px;
+  padding: var(--space-3) var(--space-4);
+  border-width: 2px;
+  background: linear-gradient(135deg, rgba(var(--color-signal-rgb), 0.16), rgba(var(--color-signal-rgb), 0.04)), var(--color-surface);
+  box-shadow: 0 0 0 4px rgba(var(--color-signal-rgb), 0.08);
+}
+
+.social-bar__item--primary .social-bar__icon {
+  width: 48px;
+  height: 48px;
+}
+
+.social-bar__item--primary .social-bar__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.social-bar__item--primary .social-bar__name {
+  font-size: var(--text-base);
+}
+
+.social-bar__item--primary .social-bar__handle {
+  font-size: var(--text-lg, 1.125rem);
+  font-weight: 700;
+  color: var(--color-ink);
+  letter-spacing: 0.02em;
+  overflow: visible;
+}
+
+/* La etiqueta va sobre el borde para no cortar el número en celular. */
+.social-bar__badge {
+  position: absolute;
+  top: -11px;
+  right: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--color-signal);
+  color: var(--color-on-signal);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .social-bar__link--primary {

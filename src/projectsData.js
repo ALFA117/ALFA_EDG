@@ -617,9 +617,18 @@ export const projects = [
 ];
 
 // Orden: lo que más le sirve a quien contrata un dev va primero (código y
-// perfil); el correo es la acción principal y se resalta en SocialBar.
-// Regla del dueño: nada de apellidos ni teléfono en lo público.
+// perfil). WhatsApp es el contacto PRIORITARIO (pedido de Edgar, 10-dic-2026):
+// va primero, ocupa toda la fila en SocialBar y es el botón principal del hero.
+// Regla del dueño: nada de apellidos en lo público.
+export const whatsapp = {
+  name: 'WhatsApp',
+  url: 'https://wa.me/525655102956?text=Hola%20Edgar%2C%20vi%20tu%20portafolio%20y%20quiero%20platicar%20de%20un%20proyecto',
+  icon: 'whatsapp',
+  handle: '+52 56 5510 2956',
+};
+
 export const socials = [
+  whatsapp,
   {
     name: 'GitHub',
     url: 'https://github.com/ALFA117',

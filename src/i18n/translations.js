@@ -40,6 +40,7 @@ export const strings = {
         `${n} projects you can open today, backend to frontend, all built by me.`,
       ],
       closing: 'Need the developer who actually delivers? Let’s talk.',
+      whatsapp: 'Message me on WhatsApp',
       cta: 'See my projects',
       github: 'My GitHub',
       chips: { web3: 'Web3', ai: 'AI', security: 'Security' },
@@ -83,7 +84,8 @@ export const strings = {
     },
     contact: {
       heading: 'Contact',
-      body: 'Follow me or send me an email to talk about your project.',
+      body: 'The fastest way to reach me is WhatsApp: message me and let’s talk about your project.',
+      badge: 'Fastest reply',
     },
     projectRow: { status: { live: 'Live', demo: 'Demo', offline: 'Offline' }, flagship: 'Flagship project', previewError: 'Preview unavailable', opens: 'opens in a new tab' },
     photoReel: {
@@ -117,6 +119,7 @@ export const strings = {
         `${n} proyectos que puedes abrir hoy, de backend a frontend, todos hechos por mí.`,
       ],
       closing: '¿Buscas al desarrollador que sí entrega? Hablemos.',
+      whatsapp: 'Escríbeme por WhatsApp',
       cta: 'Ver mis proyectos',
       github: 'Mi GitHub',
       chips: { web3: 'Web3', ai: 'IA', security: 'Seguridad' },
@@ -160,7 +163,8 @@ export const strings = {
     },
     contact: {
       heading: 'Contacto',
-      body: 'Sígueme o escríbeme un correo para hablar de tu proyecto.',
+      body: 'La forma más rápida de contactarme es WhatsApp: escríbeme y platicamos de tu proyecto.',
+      badge: 'Respuesta rápida',
     },
     projectRow: { status: { live: 'En vivo', demo: 'Demo', offline: 'Fuera de línea' }, flagship: 'Proyecto insignia', previewError: 'Vista previa no disponible', opens: 'abre en otra pestaña' },
     photoReel: {
