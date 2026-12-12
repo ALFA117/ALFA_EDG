@@ -1,3 +1,5 @@
+import previewImg_mongli_mou from './assets/previews/mongli-mou.webp';
+import previewImg_berlin from './assets/previews/berlin.webp';
 import previewImg_pepe from './assets/previews/pepe.webp';
 import previewImg_koalak_care from './assets/previews/koalak-care.webp';
 import previewImg_kiopay from './assets/previews/kiopay.webp';
@@ -44,6 +46,20 @@ import previewImg_dental_estetica from './assets/previews/dental-estetica.webp';
 
 // Orden: lo mas reciente primero.
 export const projects = [
+  {
+    name: 'Mongli.mou',
+    alias: { en: 'Peso infrastructure for apps', es: 'Infraestructura de pesos para apps' },
+    url: 'https://mongli-mou.vercel.app/',
+    status: 'demo',
+    env: { en: 'Stellar testnet · simulated SPEI', es: 'Stellar testnet · SPEI simulado' },
+    preview: previewImg_mongli_mou,
+    bucket: 'Infra',
+    tag: { en: 'Web3 · Stellar · Fintech API', es: 'Web3 · Stellar · API fintech' },
+    description: {
+      en: 'One API for apps that move Mexican pesos over Stellar: it verifies users (CLABE, RFC, CURP, email and Stellar addresses, live), quotes MXN to USDC or XLM and back with real rates and the mainnet DEX price, opens passkey wallets (an OpenZeppelin smart account on Soroban) and settles test deposits with a real Stellar testnet payment. It has test API keys, signed webhooks, a TypeScript SDK, OpenAPI, a live status page and an evidence page that reads every settlement from Horizon. The peso side (SPEI) is simulated and labelled as such; no real money moves. Open source, bilingual, 420+ tests.',
+      es: 'Una sola API para apps que mueven pesos mexicanos sobre Stellar: verifica usuarios (CLABE, RFC, CURP, correo y direcciones Stellar, en vivo), cotiza de MXN a USDC o XLM y de regreso con tipo de cambio real y el precio del DEX de mainnet, abre wallets con passkey (una smart account de OpenZeppelin en Soroban) y liquida depósitos de prueba con un pago real en Stellar testnet. Trae llaves de prueba, webhooks firmados, SDK en TypeScript, OpenAPI, página de estado en vivo y una página de evidencia que lee cada liquidación desde Horizon. El lado de pesos (SPEI) es simulado y así se indica; no se mueve dinero real. Open source, bilingüe, más de 420 pruebas.',
+    },
+  },
   {
     name: 'Pepe',
     alias: { en: 'The classmate who gets it wrong', es: 'El compañero que se equivoca' },
@@ -109,6 +125,20 @@ export const projects = [
     description: {
       en: 'A service that pseudonymizes the support conversations of a fictional fintech (Kipu Pay). Each customer gets a stable disguise (another name, ID number and email) that holds across chats, documents and tables, so the data can train models without exposing anyone. Rule-based, no generative AI. Built with @ElizabethCruz-CM at the Frontier CDMX/26 hackathon (lab10.ai); you can try it with a message on the page.',
       es: 'Servicio que seudonimiza las conversaciones de soporte de una fintech ficticia (Kipu Pay). Cada cliente recibe un disfraz estable, con otro nombre, otra cédula y otro correo, que se mantiene en chats, documentos y tablas, para que los datos sirvan para entrenar modelos sin exponer a nadie. Funciona con reglas, sin IA generativa. Hecho con @ElizabethCruz-CM en el hackathon Frontier CDMX/26 (lab10.ai); en la página puedes probarlo con un mensaje.',
+    },
+  },
+  {
+    name: 'Berlin',
+    alias: { en: 'Nursing planner + gym coach', es: 'Agenda de enfermería + coach de gimnasio' },
+    url: 'https://berlin-agenda.vercel.app/guia',
+    status: 'live',
+    env: { en: 'Installable PWA · push notifications', es: 'PWA instalable · notificaciones push' },
+    preview: previewImg_berlin,
+    bucket: 'Web2',
+    tag: { en: 'PWA · Productivity · Fitness', es: 'PWA · Productividad · Fitness' },
+    description: {
+      en: 'Two apps with one account. The planner is for nursing students: tasks with an urgency traffic light, classes, exams, night shifts and weighted grades, plus an assistant that creates an exam with its study steps and reminders in one tap. The coach side is for gym trainers: clients with measurements and goals, day-by-day routines from a catalog of about 400 exercises in Spanish, routines dictated by voice and arranged by AI (Groq), sessions and payments, and a client app with "Train now" and progress. Installable PWA with push notifications that works offline. Next.js 16 + Supabase; the link opens the public user guide.',
+      es: 'Dos apps con una sola cuenta. La agenda es para estudiantes de enfermería: pendientes con semáforo de urgencia, clases, exámenes, guardias nocturnas y promedio ponderado, y un asistente que crea un examen con sus pasos de estudio y recordatorios en un toque. El coach es para entrenadores de gimnasio: clientes con medidas y meta, rutinas por día con un catálogo de cerca de 400 ejercicios en español, rutinas dictadas por voz que la IA (Groq) acomoda, sesiones y cobros, y una app para el cliente con «Entrenar ahora» y su progreso. PWA instalable con notificaciones push que funciona sin señal. Next.js 16 + Supabase; el enlace abre la guía de uso pública.',
     },
   },
   {
@@ -676,4 +706,4 @@ export const socials = [
 // Última revisión manual de que cada link del registro responde (HTTP 200).
 // Se muestra tal cual en el hero junto con su fecha; actualízala al volver
 // a revisar, no la cambies sin revisar.
-export const linkCheck = { date: '2026-11-28', ok: 42, total: 42 };
+export const linkCheck = { date: '2026-12-10', ok: 44, total: 44 };
