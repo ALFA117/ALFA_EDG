@@ -1,3 +1,6 @@
+import previewImg_loteria_tech from './assets/previews/loteria-tech.webp';
+import previewImg_leash_orbit from './assets/previews/leash-orbit.webp';
+import previewImg_mou_memory from './assets/previews/mou-memory.webp';
 import previewImg_mongli_mou from './assets/previews/mongli-mou.webp';
 import previewImg_berlin from './assets/previews/berlin.webp';
 import previewImg_pepe from './assets/previews/pepe.webp';
@@ -46,6 +49,48 @@ import previewImg_dental_estetica from './assets/previews/dental-estetica.webp';
 
 // Orden: lo mas reciente primero.
 export const projects = [
+  {
+    name: 'Lotería Tech',
+    alias: { en: 'Tech concepts as a Mexican lotería', es: 'Conceptos de tecnología en lotería' },
+    url: 'https://loteria-tech.vercel.app/',
+    status: 'live',
+    env: { en: 'Runs entirely in your browser', es: 'Todo corre en tu navegador' },
+    preview: previewImg_loteria_tech,
+    bucket: 'Web2',
+    tag: { en: 'Web2 · Education', es: 'Web2 · Educación' },
+    description: {
+      en: 'An interactive glossary shaped like the Mexican lotería: 102 cards on AI, security, infrastructure and data that you flip, mark with a bean once you know them, and play on a 3×3 board where the caller reads the definition. It includes 16 hands-on labs: encrypt a text and break it, tamper with a JWT, charge twice without an idempotency key. The AES, SHA-256 and HS256 are real (WebCrypto) and anything simulated says so. Progress is saved in your browser, with no account. In Spanish.',
+      es: 'Un glosario interactivo con forma de lotería: 102 cartas de IA, seguridad, infraestructura y datos que volteas, marcas con un frijol cuando ya te las sabes y juegas en una tabla de 3×3 donde el gritón canta la definición. Trae 16 laboratorios para tocar los conceptos: cifrar un texto y romperlo, alterar un JWT o cobrar dos veces por no usar llave de idempotencia. El AES, el SHA-256 y el HS256 son reales (WebCrypto) y lo simulado lo dice en pantalla. El avance se guarda en tu navegador, sin cuenta.',
+    },
+  },
+  {
+    name: 'Leash Orbit Mou',
+    alias: { en: 'AI agents on an on-chain leash', es: 'Agentes de IA con correa on-chain' },
+    url: 'https://leash-orbit-mou.vercel.app/',
+    status: 'demo',
+    env: { en: 'Stellar testnet', es: 'Stellar testnet' },
+    preview: previewImg_leash_orbit,
+    bucket: 'Infra',
+    tag: { en: 'Web3 · AI Agents · Soroban', es: 'Web3 · Agentes de IA · Soroban' },
+    description: {
+      en: 'An AI agent that pays for each answer token by token, from an account whose limits it cannot break even if its key is stolen. The core is channel-guard, a Soroban policy for OpenZeppelin smart accounts: it approves payment channels that do not exist yet, caps the daily budget and only allows approved providers and merchants (x402). A thousand tokens cost two transactions; the rest are signed vouchers off-chain. All 11 recorded attacks were blocked, and on the page you can try to make the agent overspend. 617 TypeScript tests and 149 contract tests. Testnet only, not audited. Built for Stellar Hacks: Full Orbit.',
+      es: 'Un agente de IA que paga cada respuesta token por token, desde una cuenta cuyos límites no puede romper aunque le roben la llave. El corazón es channel-guard, una política de Soroban para smart accounts de OpenZeppelin: aprueba canales de pago que todavía no existen, pone tope al gasto diario y solo deja pagar a proveedores y comercios aprobados (x402). Mil tokens cuestan dos transacciones; lo demás son vales firmados fuera de la cadena. Los 11 ataques registrados quedaron bloqueados, y en la página puedes intentar que el agente gaste de más. 617 pruebas en TypeScript y 149 de contratos. Solo testnet, sin auditoría. Hecho para Stellar Hacks: Full Orbit.',
+    },
+  },
+  {
+    name: 'Mou Memory',
+    alias: 'ContextCon · Remember the Attacker',
+    url: 'https://mou-memory.vercel.app/',
+    status: 'demo',
+    env: { en: 'Recorded Meko run · synthetic data', es: 'Corrida grabada en Meko · datos sintéticos' },
+    preview: previewImg_mou_memory,
+    bucket: 'Seguridad',
+    tag: { en: 'Security · AI Agents · Fraud', es: 'Seguridad · Agentes de IA · Fraude' },
+    description: {
+      en: 'Fraud-detection agents that share one memory in Meko, so a patient attacker cannot hide between their context windows. In the main recorded run (1,998 synthetic events, 5 hidden attacks), agents alone stopped 2 of 5 and lost $84,500 MXN; sharing memory they stopped all 5 and lost $0, with one false alert. The agents decide with rules and a language model only writes the explanation, so every block can be audited. In "Try to rob the bank" you are the thief. Built for ContextCon.',
+      es: 'Agentes antifraude que comparten una sola memoria en Meko, para que un atacante paciente no se esconda entre sus ventanas de contexto. En la corrida principal grabada (1,998 eventos sintéticos, 5 ataques escondidos), los agentes solos detuvieron 2 de 5 y perdieron $84,500 MXN; con memoria compartida detuvieron los 5 y perdieron $0, con una alerta falsa. Los agentes deciden con reglas y un modelo de lenguaje solo redacta la explicación, así que cada bloqueo se puede auditar. En «Intenta robar» tú eres el ladrón. Hecho para ContextCon.',
+    },
+  },
   {
     name: 'Mongli.mou',
     alias: { en: 'Peso infrastructure for apps', es: 'Infraestructura de pesos para apps' },
@@ -110,8 +155,8 @@ export const projects = [
     bucket: 'IA',
     tag: { en: 'AI · Claude Code', es: 'IA · Claude Code' },
     description: {
-      en: 'The 20 Claude Code skills I use every day, in Spanish and installed with one command: web design, animation with Motion, videos with HyperFrames, HeyGen avatars and an idea council. The installer backs up any skill you already had and checks Node.js, Python and ffmpeg.',
-      es: 'Las 20 skills de Claude Code que uso todos los días, en español y instaladas con un solo comando: diseño web, animación con Motion, videos con HyperFrames, avatares de HeyGen y un consejo de ideas. El instalador respalda las skills que ya tenías y revisa Node.js, Python y ffmpeg.',
+      en: 'The 30 Claude Code skills I use every day, in Spanish and installed with one command: web design, scroll-driven pages, animation with Motion, videos with HyperFrames, security reviews, HeyGen avatars and an idea council. The installer backs up any skill you already had and checks Node.js, Python and ffmpeg.',
+      es: 'Las 30 skills de Claude Code que uso todos los días, en español e instaladas con un solo comando: diseño web, páginas con scroll cinematográfico, animación con Motion, videos con HyperFrames, revisión de seguridad, avatares de HeyGen y un consejo de ideas. El instalador respalda las skills que ya tenías y revisa Node.js, Python y ffmpeg.',
     },
   },
   {
@@ -706,4 +751,4 @@ export const socials = [
 // Última revisión manual de que cada link del registro responde (HTTP 200).
 // Se muestra tal cual en el hero junto con su fecha; actualízala al volver
 // a revisar, no la cambies sin revisar.
-export const linkCheck = { date: '2026-12-10', ok: 44, total: 44 };
+export const linkCheck = { date: '2026-12-29', ok: 47, total: 47 };

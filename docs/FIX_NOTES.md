@@ -61,7 +61,7 @@ Audit and repair pass — 2026-09-27. Checked against production at 380px, 320px
 1. Abre https://alfaedg.vercel.app en el celular. La barra de arriba es **una sola fila** (logo, sol/luna, idioma) y abajo hay tres pestañas: Proyectos, Contacto, Fotos.
 2. Toca **Proyectos** abajo: baja al registro y la pestaña se marca en verde. Toca otra y la línea verde se mueve.
 3. Desliza de lado a lado en cualquier parte: la página **no** debe moverse horizontalmente.
-4. En el registro, la primera tarjeta es **FYV Box** y la segunda **SEPuente**; cada una dice `$ net Stellar testnet`.
+4. En el registro, las primeras tres tarjetas son **Lotería Tech**, **Leash Orbit Mou** y **Mou Memory**; la segunda dice `$ net Stellar testnet`.
 5. Toca el filtro **Web2**: aparecen 12 demos, cada una con `Demo · negocio ficticio`.
 6. Toca el sol/luna: cambia de tema y todo sigue legible. Toca **EN**: cambia el idioma.
 7. Baja al fondo: el botón de volver arriba queda **encima** de la barra inferior, no tapado por ella.

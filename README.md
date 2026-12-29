@@ -37,14 +37,14 @@ The rule of the site is **honesty over hype**: every card says which network the
 
 | Category | Projects | | Status | Projects |
 |:--|:--:|:--|:--|:--:|
-| Infra | 13 | | Live | 14 |
-| Web2 (apps and business demos) | 13 | | Demo | 27 |
+| Infra | 14 | | Live | 15 |
+| Web2 (apps and business demos) | 14 | | Demo | 29 |
 | AI | 9 | | Offline | 3 |
-| Security | 4 | | | |
+| Security | 5 | | | |
 | Gaming · Other | 2 · 2 | | | |
-| Freelance | 1 | | **Total** | **44** |
+| Freelance | 1 | | **Total** | **47** |
 
-<sub>Counted from <code>src/projectsData.js</code>. Last link check recorded there: 44/44 responding on 2026-12-10.</sub>
+<sub>Counted from <code>src/projectsData.js</code>. Last link check recorded there: 47/47 responding on 2026-12-29.</sub>
 
 <div align="center">
 <img src="docs/img/registry.jpg" alt="Project registry with category filters and the first three project cards" width="100%" />
@@ -129,7 +129,7 @@ npm run build      # runs the prebuild script, then builds to /build
 <details>
 <summary><b>Deploy</b></summary>
 
-Vercel, manual: `vercel --prod` from this folder (a git push does **not** deploy). It publishes to both Vercel projects linked to this folder; the canonical URL is `https://alfaedg.vercel.app/`.
+There are two Vercel projects. A push to `main` deploys `alfa-edg` (`alfa-edg.vercel.app`); the canonical URL, `https://alfaedg.vercel.app/`, belongs to `alfa_edg` and needs `vercel deploy --prod` from this folder. Do both on every change.
 
 </details>
 
