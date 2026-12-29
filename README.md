@@ -129,7 +129,7 @@ npm run build      # runs the prebuild script, then builds to /build
 <details>
 <summary><b>Deploy</b></summary>
 
-There are two Vercel projects. A push to `main` deploys `alfa-edg` (`alfa-edg.vercel.app`); the canonical URL, `https://alfaedg.vercel.app/`, belongs to `alfa_edg` and needs `vercel deploy --prod` from this folder. Do both on every change.
+A push to `main` deploys to Vercel and updates both `https://alfaedg.vercel.app/` (canonical) and `https://alfa-edg.vercel.app/`. To check which deployment a domain serves: `vercel inspect https://alfaedg.vercel.app`.
 
 </details>
 
